@@ -1,0 +1,1 @@
+"""Package for SimFin domain models."""

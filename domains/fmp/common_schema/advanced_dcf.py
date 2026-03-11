@@ -1,0 +1,66 @@
+from sqlalchemy import Column, String, Float
+
+from tiger_api.infra.transition.schema import DateMixin
+
+
+
+class AdvancedDCF(DateMixin):
+    """
+    Domain class for storing detailed financial metrics.
+    """
+
+    period = Column(String, primary_key=True)
+    price = Column(Float)
+    beta = Column(Float)
+    final_tax_rate = Column(Float)
+    total_debt = Column(Float)
+    total_equity = Column(Float)
+    total_capital = Column(Float)
+    diluted_shares_outstanding = Column(Float)
+    debt_weighting = Column(Float)
+    equity_weighting = Column(Float)
+    revenue = Column(Float)
+    ebitda = Column(Float)
+    operating_cash_flow = Column(Float)
+    ebit = Column(Float)
+    weighted_average_shs_out_dil = Column(Float)
+    net_debt = Column(Float)
+    inventories = Column(Float)
+    receivables = Column(Float)
+    payable = Column(Float)
+    inventories_change = Column(Float)
+    receivables_change = Column(Float)
+    payable_change = Column(Float)
+    capital_expenditure = Column(Float)
+    previous_revenue = Column(Float)
+    revenue_percentage = Column(Float)
+    tax_rate = Column(Float)
+    ebitda_percentage = Column(Float)
+    receivables_percentage = Column(Float)
+    inventories_percentage = Column(Float)
+    payable_percentage = Column(Float)
+    ebit_percentage = Column(Float)
+    capital_expenditure_percentage = Column(Float)
+    operating_cash_flow_percentage = Column(Float)
+    after_tax_cost_of_debt = Column(Float)
+    market_risk_premium = Column(Float)
+    long_term_growth_rate = Column(Float)
+    cost_of_equity = Column(Float)
+    wacc = Column(Float)
+    tax_rate_cash = Column(Float)
+    ebiat = Column(Float)
+    ufcf = Column(Float)
+    risk_free_rate = Column(Float)
+    sum_pv_ufcf = Column(Float)
+    terminal_value = Column(Float)
+    present_terminal_value = Column(Float)
+    enterprise_value = Column(Float)
+    equity_value = Column(Float)
+    equity_value_per_share = Column(Float)
+    free_cash_flow_t1 = Column(Float)
+    cost_of_debt = Column(Float)
+    depreciation = Column(Float)
+    total_cash = Column(Float)
+    depreciation_percentage = Column(Float)
+    total_cash_percentage = Column(Float)
+

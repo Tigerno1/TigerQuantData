@@ -1,0 +1,29 @@
+[
+    {
+      "id": "print_hello",
+      "func": "hello:print_hello",
+      "trigger": "interval",
+      "seconds": 1
+    },
+    {
+      "id": "print_world",
+      "func": "hello:print_world",
+      "trigger": "interval",
+      "seconds": 5
+    },
+    {
+      "id": "print_hello_every_second",
+      "func": "hello:print_hello",
+      "trigger": "interval",
+      "seconds": 1
+    },
+    {
+      "id": "print_world_at_3_15pm",
+      "func": "hello:print_world",
+      "trigger": "cron",
+      "day_of_week": "mon-fri",
+      "hour": 15,
+      "minute": 15
+    }
+]
+  
